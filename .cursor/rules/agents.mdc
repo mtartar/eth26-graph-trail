@@ -1,0 +1,8 @@
+---
+description: Project rules — see AGENTS.md
+globs: *
+alwaysApply: true
+---
+
+Read and apply the rules in [AGENTS.md](../../AGENTS.md). It is the single source of truth.
+Never read or commit real `.env` files. Never push to `main`.
